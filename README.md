@@ -111,3 +111,25 @@ GitHub: [Dharshini-1804](https://github.com/Dharshini-1804)
 ---
 
 *Developed as a machine learning project for flood severity research.*
+
+## 📚 Dataset and Attribution
+
+This project uses the INDOFLOODS dataset developed by
+Sai Kiran Kuntla and Manabendra Saharia, IIT Delhi.
+
+Original dataset:
+https://doi.org/10.5281/zenodo.14584654
+
+Research paper:
+Kuntla, S. K., & Saharia, M. (2025).
+INDOFLOODS: A Comprehensive Database for Flood Events
+in India Enhanced with Catchment Attributes.
+Bulletin of the American Meteorological Society,
+106(2), E333–E343.
+
+https://doi.org/10.1175/BAMS-D-24-0008.1
+
+Dataset licence: Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+FloodSense is an independent machine learning project.
+The analysis, model and conclusions are our own.

@@ -1,135 +1,124 @@
+# Hi, I'm Dharshini P J 👋
 
-# 🌊 FloodSense AI
+### B.Tech Artificial Intelligence and Data Science Student | Aspiring AI/ML Engineer
 
-### Machine Learning-Based Flood Severity Classification
-
-FloodSense AI is a machine learning research prototype that classifies recorded flood events into **Flood** and **Severe Flood** categories using rainfall data and geographical catchment characteristics.
-
-## 🎯 Project Objective
-
-To explore how rainfall patterns and catchment characteristics can help classify flood-event severity using machine learning.
-
-## 👥 Intended Users
-
-- Disaster management researchers
-- Environmental scientists
-- Hydrology students and researchers
-- Water resource planners
-
-## ✨ Features
-
-- Monitoring gauge selection
-- Rainfall input for T1d to T10d
-- Automatic catchment characteristic selection
-- Flood severity classification
-- Estimated severe flood probability
-- Prediction probability chart
-
-## 🛠️ Technologies Used
-
-- Python
-- Pandas
-- NumPy
-- Scikit-learn
-- Streamlit
-- Matplotlib
-- Joblib
-
-## 🧠 Machine Learning
-
-**Algorithm:** Random Forest Classifier
-
-**Target Classes:**
-- Flood
-- Severe Flood
-
-**Evaluation Method:** Gauge-based train-test split to evaluate performance on unseen monitoring gauges.
-
-## 📊 Model Performance
-
-| Metric | Result |
-|---|---:|
-| Accuracy | 63.32% |
-| Balanced Accuracy | 62.96% |
-| ROC-AUC | 0.693 |
-| Severe Flood Recall | 62% |
-
-## 📁 Project Structure
-
-```text
-FloodSense/
-├── data/
-├── models/
-│   └── floodsense_model.joblib
-├── app.py
-├── train.py
-├── baseline.py
-├── rainfall_model.py
-├── requirements.txt
-├── README.md
-└── .gitignore
-```
-
-## 🚀 Run Locally
-
-1. Clone the repository:
-
-```bash
-git clone https://github.com/Dharshini-1804/FloodSense.git
-```
-
-2. Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-3. Run the application:
-
-```bash
-streamlit run app.py
-```
-
-## ⚠️ Limitations
-
-- This is an academic research prototype.
-- It classifies flood-event severity; it does not predict future flood occurrence.
-- It does not provide live weather data or emergency alerts.
-- Model probabilities are not calibrated real-world risk estimates.
-- Predictions should not replace official flood warnings.
-
-## 👩‍💻 Developer
-
-**Dharshini P J**
-
-B.Tech Artificial Intelligence and Data Science
-
-Velammal Engineering College
-
-GitHub: [Dharshini-1804](https://github.com/Dharshini-1804)
+🎓 Velammal Engineering College  
+📅 Expected Graduation: 2028  
+📍 India
 
 ---
 
-*Developed as a machine learning project for flood severity research.*
+## 👩‍💻 About Me
 
-## 📚 Dataset and Attribution
+I am an Artificial Intelligence and Data Science student passionate about building practical technology solutions using Python, Machine Learning and Data Science.
 
-This project uses the INDOFLOODS dataset developed by
-Sai Kiran Kuntla and Manabendra Saharia, IIT Delhi.
+I enjoy solving real-world problems through technology, developing intelligent applications and continuously improving my technical skills through hands-on projects.
 
-Original dataset:
-https://doi.org/10.5281/zenodo.14584654
+My goal is to build impactful AI solutions and pursue opportunities in the global technology industry.
 
-Research paper:
-Kuntla, S. K., & Saharia, M. (2025).
-INDOFLOODS: A Comprehensive Database for Flood Events
-in India Enhanced with Catchment Attributes.
-Bulletin of the American Meteorological Society,
-106(2), E333–E343.
+---
 
-https://doi.org/10.1175/BAMS-D-24-0008.1
+## 🛠️ Technical Skills
 
-Dataset licence: Creative Commons Attribution 4.0 International (CC BY 4.0).
+- **Programming Languages:** Python, C
+- **Data Science:** Pandas, NumPy
+- **Machine Learning:** Scikit-learn, Random Forest
+- **Database:** SQL
+- **Web Applications:** Streamlit
+- **Tools:** Git, GitHub, VS Code
 
-FloodSense is an independent machine learning project.
-The analysis, model and conclusions are our own.
+---
+
+## 🚀 Featured Projects
+
+### 🌾 1. FarmGuardAI
+
+An AI-powered agricultural application designed to support farmers with data-driven insights.
+
+**Technologies:** Python, Machine Learning, Streamlit
+
+- [GitHub Repository](https://github.com/Dharshini-1804/FarmGuardAI)
+- [Live Demo](https://farmguardai-3rkwyntfb3psbzsxlxfren.streamlit.app/)
+
+### 🥗 2. FreshTrack
+
+An AI-powered food inventory and waste reduction system.
+
+**Features:**
+- Food inventory management
+- Expiry date tracking
+- Food waste risk identification
+- Expiry notifications
+
+**Technologies:** Python, Machine Learning, Streamlit
+
+- [GitHub Repository](https://github.com/Dharshini-1804/FreshTrack)
+- [Live Demo](https://freshtrack-ttlgvgsp2vefc8wjbbsjeh.streamlit.app/)
+
+### 🛡️ 3. ScamShield
+
+A machine learning-based application designed to identify potentially fraudulent messages and scams.
+
+**Features:**
+- Scam detection
+- Machine learning-based classification
+- Interactive application
+
+**Technologies:** Python, Machine Learning
+
+- [GitHub Repository](https://github.com/Dharshini-1804/ScamShield)
+- [Live Demo](https://scamshield-bdte.onrender.com/)
+
+### 🌊 4. FloodSense AI
+
+A machine learning research prototype that classifies recorded flood events into Flood and Severe Flood categories using rainfall and catchment characteristics.
+
+**Features:**
+- Random Forest classification
+- INDOFLOODS dataset
+- Rainfall and geographical feature analysis
+- Flood severity probability estimates
+
+**Technologies:** Python, Pandas, Scikit-learn, Streamlit
+
+- [GitHub Repository](https://github.com/Dharshini-1804/FloodSense)
+- [Live Demo](https://floodsense-mqynz3nwgw4lfrmchbcjbb.streamlit.app/)
+
+---
+
+## 📜 Certifications
+
+- Python Programming
+- C Programming
+- Snowflake SQL Introduction
+- Snowflake Introduction
+- Google Cloud AI Studio
+- DataCamp SQL Certifications
+
+---
+
+## 🎯 Career Interests
+
+- Artificial Intelligence
+- Machine Learning
+- Data Science
+- Data Analytics
+- AI Research and Development
+
+---
+
+## 📊 GitHub
+
+[![GitHub](https://img.shields.io/badge/GitHub-Dharshini--1804-black?style=for-the-badge&logo=github)](https://github.com/Dharshini-1804)
+
+---
+
+## 📫 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/dharshini-pj-44b777353/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/Dharshini-1804)
+
+---
+
+*Learning, building and growing through technology.* 🚀

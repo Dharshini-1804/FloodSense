@@ -1,124 +1,113 @@
-# Hi, I'm Dharshini P J 👋
 
-### B.Tech Artificial Intelligence and Data Science Student | Aspiring AI/ML Engineer
+# 🌊 FloodSense AI
 
-🎓 Velammal Engineering College  
-📅 Expected Graduation: 2028  
-📍 India
+### Machine Learning-Based Flood Severity Classification
 
----
+FloodSense AI is a machine learning research prototype that classifies recorded flood events into **Flood** and **Severe Flood** categories using rainfall data and geographical catchment characteristics.
 
-## 👩‍💻 About Me
+## 🎯 Project Objective
 
-I am an Artificial Intelligence and Data Science student passionate about building practical technology solutions using Python, Machine Learning and Data Science.
+To explore how rainfall patterns and catchment characteristics can help classify flood-event severity using machine learning.
 
-I enjoy solving real-world problems through technology, developing intelligent applications and continuously improving my technical skills through hands-on projects.
+## 👥 Intended Users
 
-My goal is to build impactful AI solutions and pursue opportunities in the global technology industry.
+- Disaster management researchers
+- Environmental scientists
+- Hydrology students and researchers
+- Water resource planners
 
----
+## ✨ Features
 
-## 🛠️ Technical Skills
+- Monitoring gauge selection
+- Rainfall input for T1d to T10d
+- Automatic catchment characteristic selection
+- Flood severity classification
+- Estimated severe flood probability
+- Prediction probability chart
 
-- **Programming Languages:** Python, C
-- **Data Science:** Pandas, NumPy
-- **Machine Learning:** Scikit-learn, Random Forest
-- **Database:** SQL
-- **Web Applications:** Streamlit
-- **Tools:** Git, GitHub, VS Code
+## 🛠️ Technologies Used
 
----
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Streamlit
+- Matplotlib
+- Joblib
 
-## 🚀 Featured Projects
+## 🧠 Machine Learning
 
-### 🌾 1. FarmGuardAI
+**Algorithm:** Random Forest Classifier
 
-An AI-powered agricultural application designed to support farmers with data-driven insights.
+**Target Classes:**
+- Flood
+- Severe Flood
 
-**Technologies:** Python, Machine Learning, Streamlit
+**Evaluation Method:** Gauge-based train-test split to evaluate performance on unseen monitoring gauges.
 
-- [GitHub Repository](https://github.com/Dharshini-1804/FarmGuardAI)
-- [Live Demo](https://farmguardai-3rkwyntfb3psbzsxlxfren.streamlit.app/)
+## 📊 Model Performance
 
-### 🥗 2. FreshTrack
+| Metric | Result |
+|---|---:|
+| Accuracy | 63.32% |
+| Balanced Accuracy | 62.96% |
+| ROC-AUC | 0.693 |
+| Severe Flood Recall | 62% |
 
-An AI-powered food inventory and waste reduction system.
+## 📁 Project Structure
 
-**Features:**
-- Food inventory management
-- Expiry date tracking
-- Food waste risk identification
-- Expiry notifications
+```text
+FloodSense/
+├── data/
+├── models/
+│   └── floodsense_model.joblib
+├── app.py
+├── train.py
+├── baseline.py
+├── rainfall_model.py
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
 
-**Technologies:** Python, Machine Learning, Streamlit
+## 🚀 Run Locally
 
-- [GitHub Repository](https://github.com/Dharshini-1804/FreshTrack)
-- [Live Demo](https://freshtrack-ttlgvgsp2vefc8wjbbsjeh.streamlit.app/)
+1. Clone the repository:
 
-### 🛡️ 3. ScamShield
+```bash
+git clone https://github.com/Dharshini-1804/FloodSense.git
+```
 
-A machine learning-based application designed to identify potentially fraudulent messages and scams.
+2. Install dependencies:
 
-**Features:**
-- Scam detection
-- Machine learning-based classification
-- Interactive application
+```bash
+pip install -r requirements.txt
+```
 
-**Technologies:** Python, Machine Learning
+3. Run the application:
 
-- [GitHub Repository](https://github.com/Dharshini-1804/ScamShield)
-- [Live Demo](https://scamshield-bdte.onrender.com/)
+```bash
+streamlit run app.py
+```
 
-### 🌊 4. FloodSense AI
+## ⚠️ Limitations
 
-A machine learning research prototype that classifies recorded flood events into Flood and Severe Flood categories using rainfall and catchment characteristics.
+- This is an academic research prototype.
+- It classifies flood-event severity; it does not predict future flood occurrence.
+- It does not provide live weather data or emergency alerts.
+- Model probabilities are not calibrated real-world risk estimates.
+- Predictions should not replace official flood warnings.
 
-**Features:**
-- Random Forest classification
-- INDOFLOODS dataset
-- Rainfall and geographical feature analysis
-- Flood severity probability estimates
+## 👩‍💻 Developer
 
-**Technologies:** Python, Pandas, Scikit-learn, Streamlit
+**Dharshini P J**
 
-- [GitHub Repository](https://github.com/Dharshini-1804/FloodSense)
-- [Live Demo](https://floodsense-mqynz3nwgw4lfrmchbcjbb.streamlit.app/)
+B.Tech Artificial Intelligence and Data Science
 
----
+Velammal Engineering College
 
-## 📜 Certifications
-
-- Python Programming
-- C Programming
-- Snowflake SQL Introduction
-- Snowflake Introduction
-- Google Cloud AI Studio
-- DataCamp SQL Certifications
-
----
-
-## 🎯 Career Interests
-
-- Artificial Intelligence
-- Machine Learning
-- Data Science
-- Data Analytics
-- AI Research and Development
-
----
-
-## 📊 GitHub
-
-[![GitHub](https://img.shields.io/badge/GitHub-Dharshini--1804-black?style=for-the-badge&logo=github)](https://github.com/Dharshini-1804)
+GitHub: [Dharshini-1804](https://github.com/Dharshini-1804)
 
 ---
 
-## 📫 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/dharshini-pj-44b777353/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/Dharshini-1804)
-
----
-
-*Learning, building and growing through technology.* 🚀
+*Developed as a machine learning project for flood severity research.*
